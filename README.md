@@ -1,16 +1,39 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+https://rutvik1012.github.io/NoteApp/
 
-Currently, two official plugins are available:
+# 📝 React Notes App
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A simple note-taking web application built with **React** and **Tailwind CSS**.  
+You can **add**, **edit**, and **delete** notes, and all notes are saved in the browser using **localStorage**, so they stay even after you refresh the page.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- ➕ Add a new note with **title** and **details**
+- ✏️ Edit existing notes
+- 🗑️ Delete notes
+- 💾 Notes are stored in **localStorage** (data persists on refresh)
+- 🎯 Simple, clean UI with responsive layout
+- 🌓 Works on desktop and mobile
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+- **React** (Functional Components + Hooks)
+- **JavaScript (ES6+)**
+- **Tailwind CSS** for styling
+- **localStorage** for data persistence
+- (Optional) **Vite** or **Create React App** as the bundler
+
+---
+
+## 📂 Project Structure
+
+```bash
+src/
+  ├── App.jsx        # Main component with note logic and UI
+  ├── main.jsx       # Entry point (ReactDOM.render / createRoot)
+  ├── index.css      # Global styles (Tailwind setup etc.)
+  └── ...            # Other config/style files
